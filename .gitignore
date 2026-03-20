@@ -1,0 +1,12 @@
+# Arquivos de ambiente virtual (NÃO SUBIR)
+.venv/
+venv/
+env/
+
+# Chaves e Segredos do Streamlit (NUNCA SUBIR)
+.streamlit/secrets.toml
+
+# Lixos nativos do Python e Mac
+__pycache__/
+*.pyc
+.DS_Store
